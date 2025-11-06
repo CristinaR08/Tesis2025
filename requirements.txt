@@ -1,0 +1,25 @@
+# Requisitos principales para notebooks de reconocimiento de emociones
+numpy
+pandas
+matplotlib
+scikit-learn
+seaborn
+torch
+torchvision
+Pillow
+kaggle
+jupyter
+
+# TensorFlow y TensorBoard (método preferido)
+tensorflow>=2.13.0
+tensorboard>=2.14.0
+tensorboard-plugin-wit
+protobuf>=3.20.0
+
+# Métricas y análisis avanzado
+psutil  # Para monitoreo de recursos
+plotly  # Gráficos interactivos adicionales
+
+# Compatibilidad y utilidades
+ipywidgets  # Para widgets interactivos en Jupyter
+tqdm  # Barras de progreso mejoradas
