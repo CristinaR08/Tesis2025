@@ -1,0 +1,6 @@
+python3.11 -m venv venv_gpu
+
+venv_gpu\Scripts\activate
+
+pip install requeriments.txt
+
