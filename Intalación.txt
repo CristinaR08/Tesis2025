@@ -1,8 +1,14 @@
-python3.11 -m venv venv_gpu
+py -3.11 -m venv venv_gpu
 
 venv_gpu\Scripts\activate
 
 python.exe -m pip install --upgrade pip
 
 pip install -r requirements.txt
+
+****Si no funciona la GPU
+
+pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+
+** despues reiniciar
 
